@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8' />
+  <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+  <title>AstroCiphers - Project Dashboard</title>
+  <meta name='author' content='Sekhar' />
+  <link rel='stylesheet' href='styles.css' />
+</head>
+<body>
+  <header class='header'>
+    <h1>AstroCiphers</h1>
+    <button id='themeToggle' aria-label='Toggle theme'>Toggle Theme</button>
+  </header>
+
+  <main class='container'>
+    <section class='card'>
+      <h2>Milestone Progress</h2>
+      <p>Track delivery progress for this project.</p>
+      <input id='progressInput' type='range' min='0' max='100' value='35' />
+      <div class='progress'><div id='progressBar'></div></div>
+      <p><span id='progressLabel'>35</span>% complete</p>
+    </section>
+
+    <section class='card'>
+      <h2>Action Items</h2>
+      <form id='taskForm'>
+        <input id='taskInput' type='text' placeholder='Add a task...' required />
+        <button type='submit'>Add</button>
+      </form>
+      <ul id='taskList'></ul>
+    </section>
+
+    <section class='card'>
+      <h2>Project Notes</h2>
+      <textarea id='notes' rows='6' placeholder='Capture key decisions and updates...'></textarea>
+    </section>
+  </main>
+
+  <script src='app.js'></script>
+</body>
+</html>

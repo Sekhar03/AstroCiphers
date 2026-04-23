@@ -1,0 +1,43 @@
+{
+  "name": "astrociphers-ml-platform",
+  "version": "1.0.0",
+  "description": "Machine learning platform with Django backend and modern frontend",
+  "main": "index.html",
+  "scripts": {
+    "start": "python djangoserver/manage.py runserver",
+    "dev": "python djangoserver/manage.py runserver 0.0.0.0:8000",
+    "build": "echo 'Build process handled by Django'",
+    "migrate": "python djangoserver/manage.py migrate",
+    "collectstatic": "python djangoserver/manage.py collectstatic --noinput",
+    "createsuperuser": "python djangoserver/manage.py createsuperuser",
+    "shell": "python djangoserver/manage.py shell",
+    "test": "python djangoserver/manage.py test",
+    "lint": "eslint frontend/**/*.js",
+    "format": "prettier --write frontend/**/*.js"
+  },
+  "keywords": [
+    "machine-learning",
+    "django",
+    "python",
+    "ml-platform",
+    "astrociphers"
+  ],
+  "author": "AstroCiphers Team",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "python": ">=3.8.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/astrociphers"
+  },
+  "bugs": {
+    "url": "https://github.com/username/astrociphers/issues"
+  },
+  "homepage": "https://github.com/username/astrociphers#readme"
+}
